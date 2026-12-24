@@ -1,9 +1,9 @@
 {
   "name": "com.rabbit-dev.active-ragdoll-wizard-unity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Active Ragdoll Wizard",
   "description": "It's literally Unity's Ragdoll Builder but for Active Ragdolls!'.",
-  "unity": "2022.3",
+  "unity": "6000.6",
   "dependencies": {
   },
   "keywords": [
