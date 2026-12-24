@@ -1,4 +1,4 @@
-![Ragdoll Wizard Image](Resources\RagWizard.png)  
+![Ragdoll Wizard Image](https://github.com/NotRabbi32/Active-Ragdoll-Wizard-Unity/blob/main/Resources/RagWizard.png)  
 
 Active Ragdoll Wizard
 ======
