@@ -1,4 +1,4 @@
-![Ragdoll Wizard Image](Resources\RagWizard.png)  
+![Ragdoll Wizard Image](https://github.com/NotRabbi32/Active-Ragdoll-Wizard-Unity/blob/main/Resources/RagWizard.png)  
 
 Active Ragdoll Wizard
 ======
@@ -18,7 +18,11 @@ A great starting point for an active ragdoll that can be customized to your liki
 
 2. In the package Manager go to the plus icon and click ```Install package from git URL...```
 
-3. Copy and Paste this GitURL ``` ```
+3. Copy and Paste this GitURL
+
+```
+https://github.com/NotRabbi32/Active-Ragdoll-Wizard-Unity.git
+```
 
 4. Click Install 
 
