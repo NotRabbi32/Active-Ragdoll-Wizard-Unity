@@ -1,0 +1,16 @@
+{
+    "name": "Rabbit_dev.RagdollWizard.Editor",
+    "rootNamespace": "Rabbit_dev.RagdollWizard.Editor",
+    "references": [
+        "GUID:05e127968d1675840b4077766051dfe3"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

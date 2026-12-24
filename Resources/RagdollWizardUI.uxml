@@ -1,0 +1,49 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/_Scripts/Editor/RagdollWizardStyles.uss?fileID=7433441132597879392&amp;guid=fd6e1b33a4445374297a61e22cccd697&amp;type=3#RagdollWizardStyles"/>
+    <ui:VisualElement style="height: auto; min-height: 87px; aspect-ratio: 4;">
+        <ui:Image name="Image" style="background-image: url(&quot;project://database/Assets/_Scripts/Editor/RagWizard.png?fileID=2539064965209140683&amp;guid=d200fc9a7d6c48640ba262b6f807c35e&amp;type=3#RagWizard_0&quot;); flex-grow: 1; flex-shrink: 0; height: auto; width: auto; max-width: 1000px; max-height: 250px; aspect-ratio: 4;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="Container" class="container" style="flex-grow: 1; flex-shrink: 0;">
+        <ui:TabView name="TabView" style="margin-bottom: 0%; color: rgb(0, 0, 0); overflow: hidden;">
+            <ui:Tab label="Ragdoll Creator" name="creator_tab" class="tab tab_container" style="min-height: 100%;">
+                <uie:ObjectField label="Assign Character" type="UnityEngine.Animator, UnityEngine.AnimationModule" name="AssignCharacterField" tooltip="The Root Game object that will be the Active Ragdoll" style="width: 340px; height: 20px; align-self: flex-start; margin-top: 10px;"/>
+                <ui:Toggle label="Humanoid" value="true" name="Humanoid" tooltip="Does character have humanoid rig or not (Humanoid allows for a more accurate Active Ragdoll)" enabled="true" style="display: none;"/>
+                <ui:Toggle label="Auto Assign Bones" value="true" name="AutoAssignBones" tooltip="Attempts to find all bones in ragdoll (based on if humanoid or not)"/>
+                <ui:Toggle label="Include Pelvis" value="true" name="IncludePelvis" tooltip="When true adds joint to pelvis. (Useful for simple Player Controllers)"/>
+                <uie:PropertyField name="TotalMassPropertyField" tooltip="Distributes the weight across the whole Ragdoll adding up to this amount (1 mass = 1 kg)"/>
+                <uie:PropertyField name="SpringStrengthPropertyField" label="Spring Strength" tooltip="The strength used to pull the joints to the proper target position (value should be fairly high)"/>
+                <uie:PropertyField name="DampingStrengthPropertyField" tooltip="Reduces strength of spring as u reach the joints proper target position (value should be fairly low)"/>
+                <ui:VisualElement style="flex-grow: 1; display: none;">
+                    <ui:Label text="Toggle Bone Groups" tooltip="Turn off bone groups when auto assigning bones" name="Label" style="margin-top: 10px; font-size: 12px; color: rgb(195, 195, 195); margin-bottom: 3px;"/>
+                    <ui:Toggle label="Fetch Fingers" value="false" name="FingerToggle"/>
+                    <ui:Toggle label="Fetch Toes" value="false" name="ToeToggle"/>
+                    <ui:Toggle label="Fetch Face" value="false" name="FaceToggle"/>
+                </ui:VisualElement>
+                <ui:Foldout text="Assigned Bones" style="color: rgb(176, 176, 176);">
+                    <uie:ObjectField label="Pelvis" name="pelvis-field"/>
+                    <uie:ObjectField label="Left Thigh" name="left-thigh-field"/>
+                    <uie:ObjectField label="Left Knee" name="left-knee-field"/>
+                    <uie:ObjectField label="Left Foot" name="left-foot-field"/>
+                    <uie:ObjectField label="Right Thigh" name="right-thigh-field"/>
+                    <uie:ObjectField label="Right Knee" name="right-knee-field"/>
+                    <uie:ObjectField label="Right Foot" name="right-foot-field"/>
+                    <uie:ObjectField label="Left Shoulder" name="left-shoulder-field"/>
+                    <uie:ObjectField label="Left Elbow" name="left-elbow-field"/>
+                    <uie:ObjectField label="Left Arm" name="left-arm-field"/>
+                    <uie:ObjectField label="Left Hand" name="left-hand-field"/>
+                    <uie:ObjectField label="Right Shoulder" name="right-shoulder-field"/>
+                    <uie:ObjectField label="Right Elbow" name="right-elbow-field"/>
+                    <uie:ObjectField label="Right Arm" name="right-arm-field"/>
+                    <uie:ObjectField label="Right Hand" name="right-hand-field"/>
+                    <uie:ObjectField label="Spine" name="spine-field"/>
+                    <uie:ObjectField label="Chest" name="chest-field"/>
+                    <uie:ObjectField label="Upper Chest" name="upper-chest-field"/>
+                    <uie:ObjectField label="Neck" name="neck-field"/>
+                    <uie:ObjectField label="Head" name="head-field"/>
+                </ui:Foldout>
+                <ui:Button text="Make Active Ragdoll" name="MakeRagdollButton" style="width: auto; height: 25px; right: auto; bottom: auto; left: auto; top: auto; align-self: center;"/>
+            </ui:Tab>
+            <ui:Tab label="About" name="about_tab" class="tab tab_container" style="min-height: 100px;"/>
+        </ui:TabView>
+    </ui:VisualElement>
+</ui:UXML>

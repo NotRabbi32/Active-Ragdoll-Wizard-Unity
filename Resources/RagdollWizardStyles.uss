@@ -1,0 +1,116 @@
+:root {
+}
+
+.header {
+    color: rgb(255, 255, 255);
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+.container {
+    background-color: rgb(18, 18, 18);
+    filter: drop-shadow(0 0 1 rgb(0, 0, 0));
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    backdrop-filter: none;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    overflow: hidden;
+    visibility: visible;
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+.unity-tab__header {
+    background-color: rgb(36, 36, 36);
+    -unity-font-style: bold;
+    font-size: 14px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: rgb(176, 176, 176);
+    -unity-background-image-tint-color: rgb(0, 0, 0);
+    filter: drop-shadow(0 0.2 7.2 rgb(0, 0, 0));
+    margin-right: 1px;
+    margin-left: 5px;
+    margin-top: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 2.5px;
+    padding-bottom: 2.5px;
+}
+
+.unity-tab__header:checked {
+    background-color: rgb(43, 43, 43);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(0, 0, 0);
+    border-bottom-width: 0;
+    border-top-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-left-color: rgb(47, 47, 47);
+    border-top-color: rgb(47, 47, 47);
+    border-right-color: rgb(47, 47, 47);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    translate: 0 0;
+    min-width: 5%;
+    min-height: 5%;
+}
+
+.tab-content {
+    background-color: rgb(34, 34, 34);
+    font-size: 20px;
+    flex-grow: 1;
+    flex-shrink: 0;
+    width: auto;
+    min-width: 100%;
+    min-height: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    overflow: hidden;
+}
+
+.unity-tab__header-underline {
+    opacity: 0;
+    background-color: rgb(10, 10, 10);
+    border-bottom-color: rgb(255, 255, 255);
+}
+
+.unity-tab-view__content-viewport {
+    background-color: rgb(18, 18, 18);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
+.unity-tab__content-container {
+    background-color: rgb(41, 41, 41);
+    flex-grow: 1;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.tab_container {
+    background-color: rgb(255, 255, 255);
+    min-width: 100%;
+    min-height: 1920px;
+    flex-grow: 1;
+    flex-shrink: 0;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    overflow: hidden;
+}

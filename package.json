@@ -1,0 +1,20 @@
+{
+  "name": "com.rabbit-dev.active-ragdoll-wizard-unity",
+  "version": "1.0.0",
+  "displayName": "Active Ragdoll Wizard",
+  "description": "It's literally Unity's Ragdoll Builder but for Active Ragdolls!'.",
+  "unity": "2022.3",
+  "dependencies": {
+  },
+  "keywords": [
+    "active ragdoll",
+    "ragdoll",
+    "upm",
+    "system"
+  ],
+  "author": {
+    "name": "Rabbit-Dev",
+    "url": "https://github.com/NotRabbi32/Simple-Dynamic-Interactions-Unity",
+    "email": "Rabbitheadon32@gmail.com"
+  }
+}
