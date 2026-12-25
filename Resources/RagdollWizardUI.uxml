@@ -1,7 +1,7 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
-    <Style src="project://database/Assets/_Scripts/Editor/RagdollWizardStyles.uss?fileID=7433441132597879392&amp;guid=fd6e1b33a4445374297a61e22cccd697&amp;type=3#RagdollWizardStyles"/>
+    <Style src="project://database/Packages/com.rabbit-dev.active-ragdoll-wizard-unity/Resources/RagdollWizardStyles.uss?fileID=7433441132597879392&amp;guid=fd6e1b33a4445374297a61e22cccd697&amp;type=3#RagdollWizardStyles"/>
     <ui:VisualElement style="height: auto; min-height: 87px; aspect-ratio: 4;">
-        <ui:Image name="Image" style="background-image: url(&quot;project://database/Assets/_Scripts/Editor/RagWizard.png?fileID=2539064965209140683&amp;guid=d200fc9a7d6c48640ba262b6f807c35e&amp;type=3#RagWizard_0&quot;); flex-grow: 1; flex-shrink: 0; height: auto; width: auto; max-width: 1000px; max-height: 250px; aspect-ratio: 4;"/>
+        <ui:Image name="Image" source="" style="background-image: resource(&quot;RagWizard&quot;); flex-grow: 1; flex-shrink: 0; height: auto; width: auto; max-width: 1000px; max-height: 250px; aspect-ratio: 4;"/>
     </ui:VisualElement>
     <ui:VisualElement name="Container" class="container" style="flex-grow: 1; flex-shrink: 0;">
         <ui:TabView name="TabView" style="margin-bottom: 0%; color: rgb(0, 0, 0); overflow: hidden;">
